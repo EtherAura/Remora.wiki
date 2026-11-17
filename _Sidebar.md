@@ -14,6 +14,7 @@
 **Running Android**
 
 - [Deploy Targets](Deploy-Targets)
+- [Windows](Windows)
 - [GPU Acceleration](GPU-Acceleration)
 - [Mirroring](Mirroring)
 - [Android Apps on the Desktop](Android-Apps-on-the-Desktop)
